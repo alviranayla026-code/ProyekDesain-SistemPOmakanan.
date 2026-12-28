@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookies Ku</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark">
+    <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="#">Cookies Ku</a>
+        
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#beranda">Beranda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#produk">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#pesanan">Buat Pesanan</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#dataCustomer">Data Customer</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#dataOrder">Data Order</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<!-- carousel -->
+<div id="beranda">
+    <div id="carouselStacked" class="carousel slide">
+
+        <!-- Judul dan tombol -->
+        <div class="d-flex justify-content-between align-items-center mb-3">
+
+            <h5 class="mb-0">Hii Selamat Datang di Toko Kami</h5>
+
+            <div>
+                <button class="btn-icon" type="button"
+                    data-bs-target="#carouselStacked"
+                    data-bs-slide="prev">
+                    ❮
+                </button>
+
+                <button class="btn-icon" type="button"
+                    data-bs-target="#carouselStacked"
+                    data-bs-slide="next">
+                    ❯
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Isi gambar carousel -->
+        <div class="carousel-inner rounded-5">
+
+            <div class="carousel-item active">
+                <img src="cookies1.jpe" class="d-block w-100" alt="Original Cookies">
+            </div>
+
+            <div class="carousel-item">
+                <img src="cookies2.jpe" class="d-block w-100" alt="Red Velvet Cookies">
+            </div>
+
+            <div class="carousel-item">
+                <img src="cookies3.jpe" class="d-block w-100" alt="Biscoff Cookies">
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+
+
+<!-- =button -->
+
+<div class="tombol-tengah">
+    <a href="#pesanan" class="btn btn-primary">Buat pesanan</a>
+    <a href="#produk" class="btn btn-outline-secondary">Lihat Menu</a>
+</div>
+
+
+<!-- Menu-->
+
+<h2 class="judul-produk" id="produk">Semua Menu</h2>
+<div id="kontrolProduk" class="kontrol-produk container"></div>
+
+<div class="daftar-produk">
+
+    <!-- Original Cookies -->
+    <section class="card">
+        <img src="original.jpe" class="card-img-top" alt="Original Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Original Cookies</h4>
+            <p class="card-text">
+                Cookies original yang gurih dan lembut dengan lelehan cokelat yang melimpah.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Red Velvet Cookies -->
+    <section class="card">
+        <img src="red.jpe" class="card-img-top" alt="Red Velvet Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Red Velvet Cookies</h4>
+            <p class="card-text">
+                Red Velvet Cookies dengan tekstur lembut, rasa manis yang pas,
+                dan taburan cokelat putih.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Biscoff Cookies -->
+    <section class="card">
+        <img src="biscof.jpe" class="card-img-top" alt="Biscoff Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Biscoff Cookies</h4>
+            <p class="card-text">
+                Biscoff Cookies dengan tekstur lembut dan chewy, memiliki rasa
+                karamel yang khas dengan perpaduan selai Biscoff yang manis
+                dan lezat di setiap gigitan.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Nutella Cookies -->
+    <section class="card">
+        <img src="nuttela.jpe" class="card-img-top" alt="Nutella Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Nutella Cookies</h4>
+            <p class="card-text">
+                Nutella Cookies dengan tekstur lembut dan chewy, dipadukan
+                dengan isian cokelat Nutella yang lumer, manis, dan kaya rasa
+                di setiap gigitan.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Birthday Cookies -->
+    <section class="card">
+        <img src="birthdy.jpe" class="card-img-top" alt="Birthday Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Birthday Cookies</h4>
+            <p class="card-text">
+                Birthday Cookies dengan tampilan warna-warni yang menarik,
+                tekstur lembut, dan rasa manis yang lezat. Cocok untuk
+                memeriahkan momen ulang tahun dan berbagai perayaan spesial.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- Matcha Cookies -->
+    <section class="card">
+        <img src="machakis.jpe" class="card-img-top" alt="Matcha Cookies">
+
+        <div class="card-body">
+            <h4 class="card-title">Matcha Cookies</h4>
+            <p class="card-text">
+                Matcha Cookies dengan tekstur lembut dan chewy, memiliki
+                cita rasa teh hijau yang khas dengan perpaduan rasa manis
+                dan sedikit pahit yang nikmat di setiap gigitan.
+            </p>
+        </div>
+    </section>
+
+</div>
+
+
+
+<!-- data customer-->  
+
+<section class="data-customer" id="dataCustomer">
+
+    <h2 class="judul-produk">Data Customer</h2>
+
+    <table class="table table-bordered">
+
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>ID Customer</th>
+                <th>Nama Customer</th>
+                <th>Alamat</th>
+                <th>No. HP</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody id="tabelCustomerBody"></tbody>
+
+    </table>
+
+</section>
+
+<!-- form -->
+
+
+<section class="form-customer" id="pesanan">
+    <h2 class="judul-produk">Form Data Customer</h2>
+
+    <form id="formPreOrder" novalidate>
+        <div class="mb-3">
+            <label for="idCustomer" class="form-label">ID Customer</label>
+            <input type="text" class="form-control" id="idCustomer"
+                placeholder="Masukkan ID Customer">
+        </div>
+
+        <div class="mb-3">
+            <label for="namaCustomer" class="form-label">Nama Customer</label>
+            <input type="text" class="form-control" id="namaCustomer"
+                placeholder="Masukkan nama customer">
+        </div>
+
+        <div class="mb-3">
+            <label for="alamat" class="form-label">Alamat</label>
+            <textarea class="form-control" id="alamat" rows="3"
+                placeholder="Masukkan alamat customer"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label for="teleponCustomer" class="form-label">Nomor HP</label>
+            <input type="tel" class="form-control" id="teleponCustomer" placeholder="Contoh: 081234567890">
+        </div>
+
+        <hr>
+        <h5 class="mb-3">Detail Pesanan</h5>
+
+        <div class="mb-3">
+            <label for="detailOrder" class="form-label">Detail Order</label>
+            <select class="form-select" id="detailOrder">
+                <option selected disabled>Pilih makanan</option>
+                <option>Original Cookies</option>
+                <option>Red Velvet Cookies</option>
+                <option>Biscoff Cookies</option>
+                <option>Nutella Cookies</option>
+                <option>Birthday Cookies</option>
+                <option>Matcha Cookies</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="jumlah" class="form-label">Jumlah Makanan</label>
+            <input type="number" class="form-control" id="jumlah"
+                placeholder="Masukkan jumlah makanan" min="1">
+        </div>
+
+        <div class="mb-3">
+            <label for="tanggalPesan" class="form-label">Tanggal Pesan</label>
+            <input type="date" class="form-control" id="tanggalPesan">
+        </div>
+
+        <div class="mb-3">
+            <label for="tanggalDiterima" class="form-label">Tanggal Diterima</label>
+            <input type="date" class="form-control" id="tanggalDiterima">
+        </div>
+
+        <hr>
+        <h5 class="mb-3">Informasi Pembayaran dan Pengantaran</h5>
+
+        <div class="mb-3">
+            <label for="metodePembayaran" class="form-label">Metode Pembayaran</label>
+            <select class="form-select" id="metodePembayaran">
+                <option selected disabled>Pilih metode pembayaran</option>
+                <option>Transfer Bank</option>
+                <option>COD</option>
+                <option>QRIS</option>
+                <option>E-Wallet</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="statusPembayaran" class="form-label">Status Pembayaran</label>
+            <select class="form-select" id="statusPembayaran">
+                <option selected disabled>Pilih status pembayaran</option>
+                <option>Belum Dibayar</option>
+                <option>Sudah Dibayar</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label for="pengantaran" class="form-label">Status Pengantaran</label>
+            <select class="form-select" id="pengantaran">
+                <option selected disabled>Pilih status pengantaran</option>
+                <option>Belum Diantar</option>
+                <option>Sedang Diantar</option>
+                <option>Sudah Diterima</option>
+            </select>
+        </div>
+
+        <div class="ringkasan-keranjang alert alert-light" id="ringkasanKeranjang">
+            <strong>Ringkasan pesanan:</strong> Belum ada produk dipilih.
+        </div>
+
+        <div class="d-flex justify-content-center gap-2">
+            <button type="submit" class="btn btn-primary">Simpan Pesanan</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+        </div>
+    </form>
+</section>
+
+
+<section class="data-order" id="dataOrder">
+    <h2 class="judul-produk">Data Order</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>ID Order</th>
+                    <th>ID Produk</th>
+                    <th>Nama Produk</th>
+                    <th>Jumlah</th>
+                    <th>Tanggal Pesan</th>
+                    <th>Tanggal Diterima</th>
+                    <th>Status Pesanan</th>
+                    <th>Status Pengantaran</th>
+                    <th>Pembayaran</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelOrderBody"></tbody>
+        </table>
+    </div>
+</section>
+
+
+
+<section class="laporan container my-5" id="laporan">
+    <h2 class="judul-produk">Laporan Penjualan</h2>
+    <div id="ringkasanLaporan" class="row g-3"></div>
+    <div class="text-center mt-3">
+        <button type="button" class="btn btn-primary" id="btnUnduhLaporan">Unduh Laporan CSV</button>
+    </div>
+</section>
+
+<footer class="text-center py-4 mt-5" style="background:#71351f;color:white;">
+    <small>© Cookies Ku — Simulasi Website Pre-Order Makanan</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
